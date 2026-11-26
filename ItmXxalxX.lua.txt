@@ -1,7 +1,7 @@
 --[[
     ITMEANS RECHAT - ULTIMATE FINAL COMPLETED (AURA + RANK FIX + PROFILE UPDATE + GALLERY FIX + REPLY SYSTEM + MUSIC SYSTEM + SCROLL LOCK + CREATOR JOIN ALERT + VOLUME CONTROL)
     Firebase: itmeans-chat-4df62-default-rtdb.asia-southeast1.firebasedatabase.app
-    Creator: XxalxX (itmeans0011)
+    Creator: UskaHuYawr (Kim_Jihoon76)
 ]]
 
 local CoreGui = game:GetService("CoreGui")
